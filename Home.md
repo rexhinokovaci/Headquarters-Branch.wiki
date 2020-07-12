@@ -1,5 +1,9 @@
 _**# Welcome to the Headquarters-Branch wiki!**_
 
+
+**# My Topology for this Project: **
+![Topology](https://github.com/rexhinokovaci/Headquarters-Branch/issues/1#issue-655438098)
+
 A router is a networking device that forwards data packets between computer networks. Routers perform the traffic directing functions on the Internet. Data sent through the internet, such as a web page or email, is in the form of data packets
 
 A router is a physical or virtual appliance that passes information between two or more packet-switched computer networks. A router inspects a given data packet's destination Internet Protocol address (IP address), calculates the best way for it to reach its destination and then forwards it accordingly
